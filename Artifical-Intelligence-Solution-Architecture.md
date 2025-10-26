@@ -1,4 +1,4 @@
 
 This Architecture View depicts the High Level Solution Architecture
 
-![Functional Architecture](https://github.com/user-attachments/assets/1d35ed19-b9ea-4afc-9303-9454d3f79dcc)
+![Islamaphobia Media Al Pattern](https://github.com/user-attachments/assets/c5f92725-d845-4eeb-9776-ec67cd0d0133)
