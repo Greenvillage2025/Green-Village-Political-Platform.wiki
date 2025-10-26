@@ -1,5 +1,4 @@
 
-This Architecture View depicts the High Level  Solution Architecture
+This Architecture View depicts the High Level Solution Architecture
 
-
-[test4.drawio.html](https://github.com/user-attachments/files/23153717/test4.drawio.html)
+![Functional Architecture](https://github.com/user-attachments/assets/1d35ed19-b9ea-4afc-9303-9454d3f79dcc)
