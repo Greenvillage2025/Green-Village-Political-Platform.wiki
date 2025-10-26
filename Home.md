@@ -3,7 +3,7 @@
 
 A Community Artificial Intelligence Initiative by the Scottish Green Village, the Green Village Political Hub Platftorm, based on a Hub Spoke Architecture Pattern is designed to achieve the following technological objectives for the Muslim communities.
 
-1.Defend the Muslim communities from Islamaphobbhia using Artificial Intelligence and Machine Learning Capabilities from the Far Right Organisations, Media and Political Parties that aim to ramp up Islamaphobia
+1.Defend the Muslim communities from Islamaphobbhia using Artificial Intelligence and Machine Learning Capabilities from the Far Right Organisations, Media and Political Parties that aim Channel, Promote and Launch Islamaphobia Attacks on Muslim Communities using distorted media and political narratives
 
 2.Automate, Orchestrate and Unify Muslim communities using digital processes to pursue channels of Political Activism, Political Lobbying, Equal Rights, Human Rights, Freedom of Speech
 
